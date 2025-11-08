@@ -19,3 +19,4 @@
 !tests/**
 !test-data
 !test-data/**
+!Cargo.lock
